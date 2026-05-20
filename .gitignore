@@ -1,0 +1,45 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Data and clinical artifacts
+data/
+Dataset/
+datasets/
+mimic*
+MIMIC*
+*.csv
+*.csv.gz
+*.jsonl
+*.parquet
+
+# Results and generated artifacts
+results/
+outputs/
+paper_assets/
+figures/
+tables/
+*.tar.gz
+*.zip
+*.pkl
+*.pt
+*.pth
+*.safetensors
+
+# Logs
+*.log
+*.out
+*.err
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

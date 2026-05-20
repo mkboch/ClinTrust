@@ -1,0 +1,10 @@
+﻿cff-version: 1.2.0
+title: "ClinTrust"
+message: "If you use this code, please cite the associated ClinTrust paper."
+type: software
+authors:
+  - family-names: "Manik"
+    given-names: "Md Motaleb Hossen"
+repository-code: "https://github.com/mkboch/ClinTrust"
+date-released: 2026-05-19
+license: MIT
